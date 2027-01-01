@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "DayMark",
+    "slug": "daymark",
+    "icon": "./assets/icon.png",
+    "version": "0.1.4",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "app.daymark.mobile"
+    },
+    "android": {
+      "package": "app.daymark.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#126C55",
+        "backgroundImage": "./assets/adaptive-background.png",
+        "foregroundImage": "./assets/adaptive-foreground.png",
+        "monochromeImage": "./assets/adaptive-monochrome.png"
+      },
+      "allowBackup": false,
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.CAMERA"
+      ],
+      "permissions": [
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT"
+      ]
+    },
+    "plugins": [
+      "./plugins/withPrivateRecents",
+      "expo-sqlite",
+      [
+        "expo-secure-store",
+        {
+          "faceIDPermission": "使用面容 ID 解锁 DayMark 日记。"
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "使用面容 ID 解锁 DayMark 日记。"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "选择要插入日记的照片。",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "0c3ed39d-2802-4209-97de-26177b64c5d4"
+      }
+    },
+    "owner": "qzwolf"
+  }
+}

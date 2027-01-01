@@ -1,0 +1,39 @@
+{
+  "name": "daymark",
+  "version": "0.1.4",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "typecheck": "tsc --noEmit",
+    "test:backend": "node --experimental-strip-types --test tests/backend.integration.mjs",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@noble/hashes": "^2.5.1",
+    "base64-js": "^1.5.1",
+    "expo": "~58.1.5",
+    "expo-blur": "~58.0.7",
+    "expo-crypto": "~58.0.9",
+    "expo-file-system": "~58.0.18",
+    "expo-image-manipulator": "~58.0.16",
+    "expo-image-picker": "~58.0.10",
+    "expo-local-authentication": "~58.0.3",
+    "expo-screen-capture": "~58.0.6",
+    "expo-secure-store": "~58.0.4",
+    "expo-sharing": "~58.0.25",
+    "expo-sqlite": "~58.0.20",
+    "fflate": "^0.8.2",
+    "lucide-react-native": "^0.577.0",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-svg": "15.16.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  }
+}
